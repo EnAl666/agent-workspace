@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel Localization"
+  short_description: "Inspect and write localization Excel files safely."
+  default_prompt: "Process this localization Excel file:"

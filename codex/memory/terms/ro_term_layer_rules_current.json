@@ -1,0 +1,1107 @@
+{
+  "version": "draft-2026-06-16",
+  "purpose": "Draft rules for RO term layering. Review prefix samples before treating this as final.",
+  "layers": {
+    "candidate_core": "Likely currencies, attributes, professions, features, system names, or short uncategorized terms; candidates for manual core review.",
+    "ui_system": "UI, settings, store, trade, map, tab, and system-facing terms.",
+    "entity": "Entity/name catalog terms such as monsters, NPCs, items, equipment, titles, pets, furniture, avatars.",
+    "cosmetic_social": "Avatar, emote, sticker, camera, background, fashion, profile, and social cosmetic content; searchable but usually not core.",
+    "achievement_collectible": "Achievements, badges, medals, honors, and collection-set names; searchable but usually not core.",
+    "life_food": "Cooking, food, farming, life career, craftwork, and production terms; searchable but usually not core.",
+    "map_feature": "Map, scene, dungeon, navigation, and obtaining-path names; important lookup layer, promote only major features to core.",
+    "skill_combat": "Skill, buff, talent, summon, and combat-related terms.",
+    "quest_dialog": "Quest, dialogue, black curtain, text bubble, and narrative terms.",
+    "feature_event": "Feature, event, guild, wedding, PvP, or social gameplay terms.",
+    "text_review": "Long source text or sentence-like content better treated as review text, not core term."
+  },
+  "prefix_layers": {
+    "AccumulatedRechargeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AchievementConfig": {
+      "draft_layer": "achievement_collectible",
+      "reason": "Key prefix indicates achievement, badge, medal, honor, or collection content; searchable but not core."
+    },
+    "ActPinchConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "User-reviewed override: pinch/action editing content belongs with cosmetic/social content, not core."
+    },
+    "ActivityConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "ActivityGiftConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "ActivityLabelConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "ActivitySortConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "AdventureEventTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "Affix": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AffixesAttributeTagTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AmuletBagTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AmuletFieldConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AmuletTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AppearanceOverviewConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "AssemblyTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AttributeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Key prefix may contain currencies, attributes, professions, features, or system names; review for core promotion."
+    },
+    "AttributeGrowthConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AuctionDividendTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AuctionItemTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AuctionSubTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AuctionTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AvatarSubpartConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "BackgroundEditingConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "BadgeConfig": {
+      "draft_layer": "achievement_collectible",
+      "reason": "Key prefix indicates achievement, badge, medal, honor, or collection content; searchable but not core."
+    },
+    "BodyRestraintConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "BossRaidTextTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "BountyChallengeAffixConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "BuffConfigTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "BuffConfigTable_PvP_KingBattle": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "CameraAdjustmentConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "CameraFilterConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "CameraMenuConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "CameraSettingsConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "CameraWeatherConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "CardFrameConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "CardPoolBaseConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "CardScreenConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "CardScreenSubTypeConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "CardTypeScreenConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "CardbackgroundConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "CharacterActionConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "CharacterFaceConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "CharacterMemeConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "ChatFrameConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "ClothingItemConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "ClothingPartConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "ClothingTabConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "ColourConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "CommunicationConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "CommunicationSettingsConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ComposeTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ControlTipsConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "CookBookConfig": {
+      "draft_layer": "life_food",
+      "reason": "Key prefix indicates cooking, food, farming, life career, or production content; searchable but not core."
+    },
+    "CookElementsConfig": {
+      "draft_layer": "life_food",
+      "reason": "Key prefix indicates cooking, food, farming, life career, or production content; searchable but not core."
+    },
+    "CurrencyConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Key prefix may contain currencies, attributes, professions, features, or system names; review for core promotion."
+    },
+    "CurrencyJumpTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "CustomizationTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "DecomposeTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "DecorationSchemeGroupConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "DecorationSchemeTagConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "DialogueCaptionsConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "DialogueRoConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "DialogueShoutConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "DungeonCompilationConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "DungeonDataLabelConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "DungeonRobotConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "DungeonsConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "EditEntryConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "EditTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ElementDisplayConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Key prefix may contain currencies, attributes, professions, features, or system names; review for core promotion."
+    },
+    "EmberEffectIndexTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EmojiTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EnchantGroupConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EngineEffectTagTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EngineEmberBaseTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EngineEmberEffectLibraryTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EnhancedListTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EquipConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "EquipResonanceConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "EquipSuitConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "ExploreEventTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FailureFunctionConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Key prefix may contain currencies, attributes, professions, features, or system names; review for core promotion."
+    },
+    "FarmAnimalConfig": {
+      "draft_layer": "life_food",
+      "reason": "Key prefix indicates cooking, food, farming, life career, or production content; searchable but not core."
+    },
+    "FashionPointConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "FashionPoolAwardVideoConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "FashionPoolBaseConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "FieldConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FireworksShowConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FlyBirdConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "FontColorConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "FoodTypeConfig": {
+      "draft_layer": "life_food",
+      "reason": "Key prefix indicates cooking, food, farming, life career, or production content; searchable but not core."
+    },
+    "ForestDialogueTipsTableConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "ForestGameOverAccountTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FreightItemTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FreightTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FriendChatListConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FriendlyDegreeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FunctionOpenAndPreviewTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FunctionTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FurnitureConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "FurniturePartConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "FurnitureTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "GameOverAccountTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "GmtActivityConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildActivityPlayConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildAuthorityConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildBanquetNPCConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "GuildBanquetTaskConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "GuildBenefitConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildBuildingConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildJobTitleConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "GuildTargetConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildTrainingConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildTrainingTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "GuildWarGroupTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "GuildWarSkillTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "HandBookConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "HeadWearScreen2Config": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "HeadWearScreenConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "HeimDungeonsConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "HeimDungeonsTypeConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "HomeAddressRoadConfig": {
+      "draft_layer": "map_feature",
+      "reason": "User-reviewed override: home address road names are map/address lookup content, not core."
+    },
+    "HonorConfig": {
+      "draft_layer": "achievement_collectible",
+      "reason": "Key prefix indicates achievement, badge, medal, honor, or collection content; searchable but not core."
+    },
+    "ImageCutConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "InteractiveConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ItemBagTypeConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "ItemConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "ItemSubcategoryConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "ItemTypeConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "JobAssignConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Key prefix may contain currencies, attributes, professions, features, or system names; review for core promotion."
+    },
+    "JobBranchTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "JumpTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "KingAccountTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "KingAllProcessTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "KingLevelDungeonTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "LifeCareerCraftworkConfig": {
+      "draft_layer": "life_food",
+      "reason": "Key prefix indicates cooking, food, farming, life career, or production content; searchable but not core."
+    },
+    "LifeCareerInfoConfig": {
+      "draft_layer": "life_food",
+      "reason": "Key prefix indicates cooking, food, farming, life career, or production content; searchable but not core."
+    },
+    "LifeCareerProductionTypeConfig": {
+      "draft_layer": "life_food",
+      "reason": "Key prefix indicates cooking, food, farming, life career, or production content; searchable but not core."
+    },
+    "LuckyFurnitureConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "LuckyFurniturePartConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "LuxurySuitConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "MVPHighlightConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "MailConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "User-reviewed override: mail titles/content are message text lookup content, not core."
+    },
+    "MapConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "MapMessageNpcTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "MedalConfig": {
+      "draft_layer": "achievement_collectible",
+      "reason": "Key prefix indicates achievement, badge, medal, honor, or collection content; searchable but not core."
+    },
+    "MerchantGuildSubTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "MerchantGuildTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "MiniLabelConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "MissionTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "MonsterAudioConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "MonsterConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "MonsterIntelligenceConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "MonsterSkillDetailsConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "MonsterSkillLabelConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "NpcConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "ObtainingPathNewConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "OtherworldInvasionMonsterConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "OtherworldInvasionMonsterDetailConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PersonalActionEditingConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "PersonalStateConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "PersonalStateTypeConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "PetAssistSetConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetBaseConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetEquipConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetEquipEffectConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetEquipEffectLevelConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetEquipLevelConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetEquipSuitConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetFavorabilityLevelConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetFavorabilitySkillConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "PetQualityShowConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetTypeConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PhotoSchemeConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "PhotoTaskConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "PlayerCardSkinConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PlayerConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "PlayerIntereactTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "PositionBuffTableConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "ProcessingTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ProfileConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "ProfileFrameConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "PvpMapBornPositionConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "PvpModeConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "RaceTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Key prefix may contain currencies, attributes, professions, features, or system names; review for core promotion."
+    },
+    "RankingListTextTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "RechargeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RecommendCombatValueTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "RecommendLabelConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RedPacketCoverConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RedPacketDetailConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RefineResonanceConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RelationDefineConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RemovalTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ResourceFirstListTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ResourceSecondListTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ResourceThirdListTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "RewardRedPacketConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "RobotTemplateTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "RookieLessonTypeTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SceneAreaConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "SceneConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "SceneDirectPortalTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ScenePositionTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SchoolConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Key prefix may contain currencies, attributes, professions, features, or system names; review for core promotion."
+    },
+    "SchoolRivalryConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Key prefix may contain currencies, attributes, professions, features, or system names; review for core promotion."
+    },
+    "SchoolRivalryGroupNameConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Key prefix may contain currencies, attributes, professions, features, or system names; review for core promotion."
+    },
+    "SchoolRivalryNickNameConfig": {
+      "draft_layer": "feature_event",
+      "reason": "User-reviewed override: school rivalry nicknames are feature/event labels, not core."
+    },
+    "SchoolRivalryScheduleInformationConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Key prefix may contain currencies, attributes, professions, features, or system names; review for core promotion."
+    },
+    "SchoolSchemeOptionConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SecretGardenBaseConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "SettingsConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SettingsOptionConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SettingsTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ShadowEquipDungeonsConfig": {
+      "draft_layer": "map_feature",
+      "reason": "Key prefix indicates map, scene, dungeon, navigation, or obtaining path content; important lookup layer but not always core."
+    },
+    "SkillConfigTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillConfigTablePvP": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillConfigTable_PvP_KingBattle": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillConfigTable_PvP_Normal": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillSettingsConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillTagsConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillTypeDesConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkyStarAttributeTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SkyStarKeyWordTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SpecialWeatherEffectConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "StallConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "StepsRewardTypeConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "StickerPaperEditingConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "StoreConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "StoreItemBlackQualityConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "StrengthenResonanceConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "StuntAttributeLibraryConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SummonConfigTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SyetemRedPacketConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "TagDefineConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "TalentCaseTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "TalentCoreBaseTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "TalentCoreTypeTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "TalentGroupTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "TaskConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "TaskTabConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "TaskTypeConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "TeamTargetConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TeamTargetTypeConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TextAndGraphicTextInstructionsTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TitleConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "TitleFrameConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "TopGuildBaseConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "TradeCommoditySubTypeTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TradeCommodityTypeTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TradeLevelFilterTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TradeShadowEquipFilterTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TreasureAuctionItemSubTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TreasureAuctionItemTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TreasuredCollectionSetConfig": {
+      "draft_layer": "achievement_collectible",
+      "reason": "Key prefix indicates achievement, badge, medal, honor, or collection content; searchable but not core."
+    },
+    "TreasuredCollectionTabConfig": {
+      "draft_layer": "achievement_collectible",
+      "reason": "Key prefix indicates achievement, badge, medal, honor, or collection content; searchable but not core."
+    },
+    "VehicleConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "WardrobeColorConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "WardrobeSchemeConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "WardrobeTabConfig": {
+      "draft_layer": "cosmetic_social",
+      "reason": "Key prefix indicates avatar, emote, sticker, camera, background, fashion, or social cosmetic content; searchable but not core."
+    },
+    "WeatherEffectConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "WeatherTimeStartConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "WeddingCandyConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "WeddingCustomizationConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "WeddingEffectConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "WeddingGiftPackConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "WeddingLevelConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "WorldMapTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "XHBodyTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ZoneLabelConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ZonePermissionConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ZoneTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    }
+  }
+}

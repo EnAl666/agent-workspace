@@ -1,0 +1,7 @@
+interface:
+  display_name: "AMA Localization"
+  short_description: "Official multilingual AMA replies"
+  default_prompt: "Use $ama-localization to translate player questions and Chinese official answers into natural multilingual player-facing replies."
+
+policy:
+  allow_implicit_invocation: true

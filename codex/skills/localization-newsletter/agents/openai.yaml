@@ -1,0 +1,4 @@
+interface:
+  display_name: "Localization Newsletter"
+  short_description: "Create verified localization industry newsletters."
+  default_prompt: "Create this week's localization newsletter:"

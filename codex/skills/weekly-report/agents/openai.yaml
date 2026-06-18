@@ -1,0 +1,4 @@
+interface:
+  display_name: "Weekly Report"
+  short_description: "Generate localization weekly reports from notes."
+  default_prompt: "Generate this week's localization report:"

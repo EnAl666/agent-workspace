@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lang Localization"
+  short_description: "Translate, review, and localize game text."
+  default_prompt: "Translate or review this localization text:"

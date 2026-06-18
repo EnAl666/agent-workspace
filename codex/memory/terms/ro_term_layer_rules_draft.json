@@ -1,0 +1,1103 @@
+{
+  "version": "draft-2026-06-16",
+  "purpose": "Draft rules for RO term layering. Review prefix samples before treating this as final.",
+  "layers": {
+    "candidate_core": "Short terms not strongly classified by prefix; candidates for manual core review.",
+    "ui_system": "UI, settings, store, trade, map, tab, and system-facing terms.",
+    "entity": "Entity/name catalog terms such as monsters, NPCs, items, equipment, titles, pets, furniture, avatars.",
+    "skill_combat": "Skill, buff, talent, summon, and combat-related terms.",
+    "quest_dialog": "Quest, dialogue, black curtain, text bubble, and narrative terms.",
+    "feature_event": "Feature, event, guild, wedding, PvP, or social gameplay terms.",
+    "text_review": "Long source text or sentence-like content better treated as review text, not core term."
+  },
+  "prefix_layers": {
+    "AccumulatedRechargeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AchievementConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ActPinchConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ActivityConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "ActivityGiftConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "ActivityLabelConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "ActivitySortConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "AdventureEventTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "Affix": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AffixesAttributeTagTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AmuletBagTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AmuletFieldConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AmuletTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AppearanceOverviewConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AssemblyTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AttributeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "AttributeGrowthConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AuctionDividendTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AuctionItemTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AuctionSubTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AuctionTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "AvatarSubpartConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "BackgroundEditingConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "BadgeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "BodyRestraintConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "BossRaidTextTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "BountyChallengeAffixConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "BuffConfigTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "BuffConfigTable_PvP_KingBattle": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "CameraAdjustmentConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "CameraFilterConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "CameraMenuConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "CameraSettingsConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "CameraWeatherConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "CardFrameConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "CardPoolBaseConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "CardScreenConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "CardScreenSubTypeConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "CardTypeScreenConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "CardbackgroundConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "CharacterActionConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "CharacterFaceConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "CharacterMemeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ChatFrameConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ClothingItemConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "ClothingPartConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ClothingTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ColourConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "CommunicationConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "CommunicationSettingsConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ComposeTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ControlTipsConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "CookBookConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "CookElementsConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "CurrencyConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "CurrencyJumpTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "CustomizationTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "DecomposeTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "DecorationSchemeGroupConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "DecorationSchemeTagConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "DialogueCaptionsConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "DialogueRoConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "DialogueShoutConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "DungeonCompilationConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "DungeonDataLabelConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "DungeonRobotConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "DungeonsConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "EditEntryConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "EditTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ElementDisplayConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "EmberEffectIndexTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EmojiTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EnchantGroupConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EngineEffectTagTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EngineEmberBaseTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EngineEmberEffectLibraryTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EnhancedListTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "EquipConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "EquipResonanceConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "EquipSuitConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "ExploreEventTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FailureFunctionConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FarmAnimalConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FashionPointConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FashionPoolAwardVideoConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FashionPoolBaseConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FieldConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FireworksShowConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FlyBirdConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "FontColorConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FoodTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ForestDialogueTipsTableConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "ForestGameOverAccountTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FreightItemTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FreightTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FriendChatListConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FriendlyDegreeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "FunctionOpenAndPreviewTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FunctionTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "FurnitureConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "FurniturePartConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "FurnitureTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "GameOverAccountTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "GmtActivityConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildActivityPlayConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildAuthorityConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildBanquetNPCConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "GuildBanquetTaskConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "GuildBenefitConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildBuildingConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildJobTitleConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "GuildTargetConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildTrainingConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "GuildTrainingTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "GuildWarGroupTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "GuildWarSkillTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "HandBookConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "HeadWearScreen2Config": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "HeadWearScreenConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "HeimDungeonsConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "HeimDungeonsTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "HomeAddressRoadConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "HonorConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ImageCutConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "InteractiveConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ItemBagTypeConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "ItemConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "ItemSubcategoryConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "ItemTypeConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "JobAssignConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "JobBranchTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "JumpTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "KingAccountTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "KingAllProcessTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "KingLevelDungeonTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "LifeCareerCraftworkConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "LifeCareerInfoConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "LifeCareerProductionTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "LuckyFurnitureConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "LuckyFurniturePartConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "LuxurySuitConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "MVPHighlightConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "MailConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "MapConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "MapMessageNpcTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "MedalConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "MerchantGuildSubTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "MerchantGuildTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "MiniLabelConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "MissionTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "MonsterAudioConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "MonsterConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "MonsterIntelligenceConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "MonsterSkillDetailsConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "MonsterSkillLabelConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "NpcConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "ObtainingPathNewConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "OtherworldInvasionMonsterConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "OtherworldInvasionMonsterDetailConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PersonalActionEditingConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "PersonalStateConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "PersonalStateTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "PetAssistSetConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetBaseConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetEquipConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetEquipEffectConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetEquipEffectLevelConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetEquipLevelConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetEquipSuitConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetFavorabilityLevelConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetFavorabilitySkillConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "PetQualityShowConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PetTypeConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PhotoSchemeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "PhotoTaskConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "PlayerCardSkinConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "PlayerConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "PlayerIntereactTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "PositionBuffTableConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "ProcessingTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ProfileConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ProfileFrameConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "PvpMapBornPositionConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "PvpModeConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "RaceTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RankingListTextTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "RechargeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RecommendCombatValueTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "RecommendLabelConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RedPacketCoverConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RedPacketDetailConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RefineResonanceConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RelationDefineConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "RemovalTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ResourceFirstListTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ResourceSecondListTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ResourceThirdListTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "RewardRedPacketConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "RobotTemplateTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "RookieLessonTypeTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SceneAreaConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "SceneConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "SceneDirectPortalTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ScenePositionTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SchoolConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "SchoolRivalryConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "SchoolRivalryGroupNameConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "SchoolRivalryNickNameConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "SchoolRivalryScheduleInformationConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "SchoolSchemeOptionConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SecretGardenBaseConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "SettingsConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SettingsOptionConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SettingsTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ShadowEquipDungeonsConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "SkillConfigTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillConfigTablePvP": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillConfigTable_PvP_KingBattle": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillConfigTable_PvP_Normal": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillSettingsConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillTagsConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkillTypeDesConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SkyStarAttributeTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SkyStarKeyWordTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "SpecialWeatherEffectConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "StallConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "StepsRewardTypeConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "StickerPaperEditingConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "StoreConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "StoreItemBlackQualityConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "StrengthenResonanceConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "StuntAttributeLibraryConfig": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SummonConfigTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "SyetemRedPacketConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "TagDefineConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "TalentCaseTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "TalentCoreBaseTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "TalentCoreTypeTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "TalentGroupTable": {
+      "draft_layer": "skill_combat",
+      "reason": "Key prefix indicates skill/combat/talent content."
+    },
+    "TaskConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "TaskTabConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "TaskTypeConfig": {
+      "draft_layer": "quest_dialog",
+      "reason": "Key prefix indicates quest/dialogue/narrative content."
+    },
+    "TeamTargetConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TeamTargetTypeConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TextAndGraphicTextInstructionsTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TitleConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "TitleFrameConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "TopGuildBaseConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "TradeCommoditySubTypeTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TradeCommodityTypeTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TradeLevelFilterTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TradeShadowEquipFilterTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TreasureAuctionItemSubTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TreasureAuctionItemTypeTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "TreasuredCollectionSetConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "TreasuredCollectionTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "VehicleConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "WardrobeColorConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "WardrobeSchemeConfig": {
+      "draft_layer": "entity",
+      "reason": "Key prefix indicates entity/name catalog content."
+    },
+    "WardrobeTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "WeatherEffectConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "WeatherTimeStartConfigTable": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "WeddingCandyConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "WeddingCustomizationConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "WeddingEffectConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "WeddingGiftPackConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "WeddingLevelConfig": {
+      "draft_layer": "feature_event",
+      "reason": "Key prefix indicates feature/event/social content."
+    },
+    "WorldMapTableConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "XHBodyTypeConfig": {
+      "draft_layer": "candidate_core",
+      "reason": "Short term with no strong prefix; review for possible core term."
+    },
+    "ZoneLabelConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ZonePermissionConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    },
+    "ZoneTabConfig": {
+      "draft_layer": "ui_system",
+      "reason": "Key prefix indicates UI/system/menu/trade/map content."
+    }
+  }
+}
