@@ -17,6 +17,18 @@ description: Safely inspect, translate, review, and write localization Excel wor
 - Read `D:\PM文件\Codex\memory\collaboration_mode.md` when deciding whether to ask or proceed with defaults.
 - For RO project files, also query `D:\PM文件\Codex\memory\terms\ro_search_index_current.sqlite` for relevant game terms before writing target-language cells. Query only relevant terms, not the full termbase.
 
+## Efficient Large-Workbook Review
+
+For proofreading workbooks with 100 or more data rows:
+
+1. Inspect structure once. If the workbook reports an implausible `A1`-only range, use the inspector's dimension-recovery behavior before assuming the file is empty.
+2. Run `scripts/excel_screen_review.py` with the source and translation headers. Do not dump every row into context.
+3. Read only candidate row numbers and at most 3-5 representative clean rows. Expand scope only when those rows reveal a repeated systemic problem.
+4. Query the termbase once with a deduplicated list of user-specified and candidate terms. Avoid historical-workbook scans and web searches unless a consequential formal-name conflict remains unresolved locally.
+5. Write all accepted revisions in one pass, then reopen once to verify row alignment, original-column preservation, placeholders, tags, and numbers.
+
+Keep unchanged rows out of review columns unless they need a visible terminology flag. A large workbook is not a reason to produce a large model-context transcript.
+
 ## Review Column Defaults
 
 - For proofreading/review tasks, do not overwrite the original translation column by default.
@@ -48,12 +60,14 @@ Example:
 Use these scripts from this skill folder:
 
 - `scripts/excel_inspect.py`: inspect workbook structure and emit UTF-8 JSON.
+- `scripts/excel_screen_review.py`: emit a compact candidate list for large proofreading workbooks without printing the full sheet.
 - `scripts/excel_write_review.py`: append translation/revision/comment columns, save a new workbook, and verify sample rows.
 
 Recommended commands:
 
 ```powershell
 python "D:\PM文件\Codex\skills\excel-localization\scripts\excel_inspect.py" "input.xlsx"
+python "D:\PM文件\Codex\skills\excel-localization\scripts\excel_screen_review.py" "input.xlsx" --source-col "原文" --translation-col "繁体"
 python "D:\PM文件\Codex\skills\excel-localization\scripts\excel_write_review.py" "input.xlsx" "results.json" --source-col "原文" --translation-col "现译"
 ```
 

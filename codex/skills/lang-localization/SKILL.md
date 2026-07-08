@@ -69,10 +69,25 @@ For translation review in Excel or table-like files:
 
 Leave rows with no meaningful issue unforced; do not invent problems to fill space.
 
+## Large Excel Review Efficiency
+
+For Excel proofreading with 100 or more data rows, keep the language pass candidate-driven:
+
+- Do not print, read, or copy the full workbook into model context.
+- Screen first for placeholder/tag/number mismatches, unusual length changes, duplicate-source variants, terminology/case inconsistencies, and user-specified focus terms.
+- Read only flagged rows plus at most 3-5 representative clean rows. Expand to a section or full sheet only when the sample shows a systemic issue.
+- Deduplicate terminology queries and run one targeted termbase lookup for the candidate terms. Do not scan historical workbooks unless the current workbook, memory, and termbase cannot resolve a consequential conflict.
+- Do not browse merely to confirm a routine proofreading choice. Browse only when the user requests it or a high-impact formal name remains unresolved after local sources.
+- Treat length expansion as a candidate signal, not proof of embellishment. Revise only when the target adds meaning, changes scope, or becomes inconsistent with parallel strings.
+- Use one write pass and one readback verification pass. Avoid repeated full-workbook dumps or broad re-analysis after the candidate list is stable.
+
 ## Style
 
 - Prefer natural mobile-game player language over literal translation.
 - Keep UI and game text concise; avoid making text much longer than the source.
+- Do not use Markdown italics in localization deliverables. Never wrap translated text in `*...*` or `_..._` for emphasis.
+- Preserve literal asterisks exactly, especially quantity syntax such as `Pet Tag*10`. Before responding, verify that every source quantity marker `*` remains present in the corresponding output.
+- When chat output contains literal asterisks or is intended for Excel copy-paste, place the deliverable in a fenced plain-text/TSV code block so Markdown cannot consume the asterisks as formatting.
 - For slogans, event names, and store copy, provide 2-3 viable versions when useful.
 - For announcements and patch notes, provide usable translations and briefly flag terminology, tone, or formatting risks when present.
 - Do not fabricate cultural origins, idiom history, or local usage claims. State uncertainty and defer to the user's language experts when evidence is weak.

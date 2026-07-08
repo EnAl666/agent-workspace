@@ -27,6 +27,17 @@ def inspect_workbook(path: Path, sheet_name: str | None, sample_size: int) -> di
         worksheet = workbook[sheet_name] if sheet_name else workbook.active
         max_row = worksheet.max_row or 0
         max_column = worksheet.max_column or 0
+
+        # Some generated workbooks cache an incorrect A1-only dimension even
+        # though sheet XML contains many rows. Recover before reporting empty.
+        dimension_recovered = False
+        if max_row <= 1 and max_column <= 1 and hasattr(worksheet, "reset_dimensions"):
+            worksheet.reset_dimensions()
+            worksheet.calculate_dimension(force=True)
+            max_row = worksheet.max_row or 0
+            max_column = worksheet.max_column or 0
+            dimension_recovered = True
+
         headers = [cell_text(worksheet.cell(row=1, column=col).value) for col in range(1, max_column + 1)]
 
         sample_rows: list[dict[str, Any]] = []
@@ -52,6 +63,7 @@ def inspect_workbook(path: Path, sheet_name: str | None, sample_size: int) -> di
             "active_sheet": worksheet.title,
             "max_row": max_row,
             "max_column": max_column,
+            "dimension_recovered": dimension_recovered,
             "headers": headers,
             "sample_rows": sample_rows,
             "empty_columns_in_sample": empty_columns,
