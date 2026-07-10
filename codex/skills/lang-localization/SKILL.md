@@ -27,6 +27,12 @@ For RO project work, run a lightweight terminology precheck before translating o
 
 - Prefer `D:\PM文件\Codex\memory\terms\ro_search_index_current.sqlite` for current RO terms. Query only terms relevant to the task; do not load the full termbase.
 - Search both the user's original term and any corrected term supplied later. When the user corrects a source term, re-query the corrected term before changing target languages.
+- For reward lists, item names, cosmetic names, titles, avatar frames, headwear, and any text using brackets or middle dots, split the term before searching:
+  - Search the full source phrase, e.g. `定制头像框【共创企划家】`, `称号·向企划抛出枯树枝`.
+  - Search the inner display name separately, e.g. `共创企划家`, `向企划抛出枯树枝`.
+  - Search embedded item or meme terms separately, e.g. `枯树枝`, `黑猫耳朵`.
+  - If the outer category is generic but the bracketed name has a termbase match, translate the outer category normally and use the termbase value inside the brackets. Example: `定制称号【向企划抛出枯树枝】*1` -> `Custom Title [Extending the Dead Branch]*1` / `ฉายาสั่งทำพิเศษ [ปา Dead Branch ใส่ทีมงาน]*1` / `Gelar Kustom [Melempar Dead Branch ke Developer]*1`.
+  - Do not infer bracketed custom names from plain meaning when a termbase match exists.
 - If an exact or clearly reliable termbase match exists, use the termbase values for all available target languages. Do not semantically translate TH/ID/PT/etc. when the termbase keeps the English item name.
 - If the termbase has no match, use a prominent flag in the response:
 
