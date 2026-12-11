@@ -1,0 +1,215 @@
+{
+  "single": {
+    "evaluation": "scenario_model_not_game_dps",
+    "parameters": {
+      "seconds": 20,
+      "step": 0.05,
+      "weaponHit": 100,
+      "freezeHit": 100,
+      "consumeHit": 200,
+      "shockwaveHit": 500,
+      "impaleHit": 100,
+      "impaleFraction": 0.1,
+      "impaleLimit": 20,
+      "impalesPerHit": 1,
+      "extractPerHit": 2,
+      "freezePerHit": 50,
+      "freezeThreshold": 100,
+      "freezeDuration": 4,
+      "freezeConsumes": 3,
+      "freezeCooldown": 4,
+      "consumeCooldown": 4,
+      "impaleCooldown": 3,
+      "freezeUses": 2,
+      "consumeUses": 2,
+      "impaleUses": 2,
+      "cooldownRecovery": 0,
+      "armTime": 0.5,
+      "actionTime": 0.5,
+      "trapLimit": 4,
+      "rearmChance": 0,
+      "rearmDelay": 0.5,
+      "maxRearms": 3,
+      "mana": 200,
+      "manaRegen": 10,
+      "manaCost": 10,
+      "seed": 42
+    },
+    "metrics": {
+      "damage": 4270,
+      "baseDamage": 2200,
+      "shockwaveDamage": 2000,
+      "extractionDamage": 70,
+      "freezes": 2,
+      "consumes": 4,
+      "unusedConsumes": 2,
+      "impalesApplied": 8,
+      "impalesExtracted": 7,
+      "impalesOverflow": 0,
+      "rearms": 0,
+      "casts": {
+        "freeze": 6,
+        "consume": 4,
+        "impale": 8
+      },
+      "hits": {
+        "freeze": 6,
+        "consume": 4,
+        "impale": 8
+      },
+      "manaBlocked": 0,
+      "idleActions": 22,
+      "peakTraps": 1,
+      "modelDps": 213.5,
+      "remainingImpales": 1,
+      "remainingConsumes": 0,
+      "pendingTraps": 0,
+      "manaEnd": 200
+    },
+    "events": [
+      {
+        "t": 2,
+        "type": "freeze",
+        "remaining": 3
+      },
+      {
+        "t": 2.5,
+        "type": "consume",
+        "remaining": 2
+      },
+      {
+        "t": 3,
+        "type": "consume",
+        "remaining": 1
+      },
+      {
+        "t": 13.5,
+        "type": "freeze",
+        "remaining": 3
+      },
+      {
+        "t": 14,
+        "type": "consume",
+        "remaining": 2
+      },
+      {
+        "t": 14.5,
+        "type": "consume",
+        "remaining": 1
+      }
+    ],
+    "limitations": [
+      "All default damage/cooldown values are synthetic placeholders, not verified gem data.",
+      "Single stationary target; automatic trigger on arming, no Detonate, no Darkness, no resistance or armor calculation.",
+      "Sequential cooldown recharge, independent rearm probability and simplified freeze/impale rules are modeling assumptions.",
+      "No ailment decay or threshold growth, no hit avoidance or player movement.",
+      "Results compare supplied scenarios only, not real game DPS."
+    ]
+  },
+  "comparison": {
+    "evaluation": "scenario_model_not_game_dps",
+    "baseline": {
+      "modelDps": 213.5,
+      "damage": 4270,
+      "freezes": 2,
+      "consumes": 4,
+      "unusedConsumes": 2,
+      "impalesApplied": 8,
+      "impalesExtracted": 7,
+      "impalesOverflow": 0,
+      "rearms": 0,
+      "manaBlocked": 0,
+      "idleActions": 22
+    },
+    "variants": [
+      {
+        "name": "extra freeze consume",
+        "overrides": {
+          "freezeConsumes": 4
+        },
+        "mean": {
+          "modelDps": 213.5,
+          "damage": 4270,
+          "freezes": 2,
+          "consumes": 4,
+          "unusedConsumes": 4,
+          "impalesApplied": 8,
+          "impalesExtracted": 7,
+          "impalesOverflow": 0,
+          "rearms": 0,
+          "manaBlocked": 0,
+          "idleActions": 22
+        },
+        "deltaPct": 0
+      },
+      {
+        "name": "30% cooldown recovery",
+        "overrides": {
+          "cooldownRecovery": 0.3
+        },
+        "mean": {
+          "modelDps": 229.5,
+          "damage": 4590,
+          "freezes": 2,
+          "consumes": 4,
+          "unusedConsumes": 2,
+          "impalesApplied": 10,
+          "impalesExtracted": 9,
+          "impalesOverflow": 0,
+          "rearms": 0,
+          "manaBlocked": 0,
+          "idleActions": 18
+        },
+        "deltaPct": 7.49414519906324
+      },
+      {
+        "name": "extra trap limit",
+        "overrides": {
+          "trapLimit": 5
+        },
+        "mean": {
+          "modelDps": 213.5,
+          "damage": 4270,
+          "freezes": 2,
+          "consumes": 4,
+          "unusedConsumes": 2,
+          "impalesApplied": 8,
+          "impalesExtracted": 7,
+          "impalesOverflow": 0,
+          "rearms": 0,
+          "manaBlocked": 0,
+          "idleActions": 22
+        },
+        "deltaPct": 0
+      },
+      {
+        "name": "10% rearm",
+        "overrides": {
+          "rearmChance": 0.1
+        },
+        "mean": {
+          "modelDps": 257.9,
+          "damage": 5158,
+          "freezes": 2.2,
+          "consumes": 5,
+          "unusedConsumes": 1.6,
+          "impalesApplied": 8.8,
+          "impalesExtracted": 7.8,
+          "impalesOverflow": 0,
+          "rearms": 2.2,
+          "manaBlocked": 0,
+          "idleActions": 21.8
+        },
+        "deltaPct": 20.79625292740046
+      }
+    ],
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "warning": "Synthetic inputs unless caller supplies verified values; not a ranking of real builds."
+  }
+}
