@@ -1,0 +1,152 @@
+{
+  "evaluation": "scenario_model_not_game_dps",
+  "baseline": {
+    "modelDps": 213.5,
+    "damage": 4270,
+    "freezes": 2,
+    "consumes": 4,
+    "unusedConsumes": 2,
+    "impalesApplied": 8,
+    "impalesExtracted": 7,
+    "impalesOverflow": 0,
+    "rearms": 0,
+    "manaBlocked": 0,
+    "idleActions": 22
+  },
+  "variants": [
+    {
+      "name": "Specialty Sapper path",
+      "overrides": {
+        "freezeConsumes": 4,
+        "trapLimit": 4,
+        "cooldownRecovery": 0,
+        "rearmChance": 0.09999999999999998
+      },
+      "mean": {
+        "modelDps": 266.8,
+        "damage": 5336,
+        "freezes": 2,
+        "consumes": 5.4,
+        "unusedConsumes": 2.6,
+        "impalesApplied": 8.6,
+        "impalesExtracted": 7.6,
+        "impalesOverflow": 0,
+        "rearms": 2.2,
+        "manaBlocked": 0,
+        "idleActions": 22
+      },
+      "deltaPct": 24.964871194379402
+    }
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "warning": "Synthetic inputs unless caller supplies verified values; not a ranking of real builds.",
+  "initialNodeIds": [],
+  "baselineMapped": [],
+  "baselineUnmapped": [],
+  "coverage": [
+    {
+      "name": "Specialty Sapper path",
+      "allocatedNodeIds": [
+        "10364",
+        "55342",
+        "17248",
+        "53960",
+        "8975",
+        "61196",
+        "56045",
+        "11604",
+        "17088",
+        "16387",
+        "24958",
+        "49652",
+        "39167",
+        "28637",
+        "55114"
+      ],
+      "mapped": [
+        {
+          "id": "55114",
+          "raw": "[Freeze] you inflict with [Hazard|Hazards] can be [Consume|Consumed] an additional time"
+        },
+        {
+          "id": "55114",
+          "raw": "[Hazard|Hazards] have 10% [Surpassing|Surpassing Chance] to [Rearm]",
+          "assumption": "independent rearm chance"
+        }
+      ],
+      "unmapped": [
+        {
+          "id": "10364",
+          "raw": "10% increased [Attack] Damage"
+        },
+        {
+          "id": "55342",
+          "raw": "+5 to any [Attributes|Attribute]"
+        },
+        {
+          "id": "17248",
+          "raw": "+5 to any [Attributes|Attribute]"
+        },
+        {
+          "id": "53960",
+          "raw": "+5 to any [Attributes|Attribute]"
+        },
+        {
+          "id": "8975",
+          "raw": "+5 to any [Attributes|Attribute]"
+        },
+        {
+          "id": "61196",
+          "raw": "+5 to any [Attributes|Attribute]"
+        },
+        {
+          "id": "56045",
+          "raw": "+5 to any [Attributes|Attribute]"
+        },
+        {
+          "id": "11604",
+          "raw": "+5 to any [Attributes|Attribute]"
+        },
+        {
+          "id": "17088",
+          "raw": "+5 to any [Attributes|Attribute]"
+        },
+        {
+          "id": "16387",
+          "raw": "+5 to any [Attributes|Attribute]"
+        },
+        {
+          "id": "24958",
+          "raw": "+5 to any [Attributes|Attribute]"
+        },
+        {
+          "id": "49652",
+          "raw": "6% increased [Hazard] Area of Effect"
+        },
+        {
+          "id": "39167",
+          "raw": "6% increased [Hazard] Area of Effect"
+        },
+        {
+          "id": "28637",
+          "raw": "6% increased [Hazard] Area of Effect"
+        },
+        {
+          "id": "55114",
+          "raw": "[Electrocute] you inflict with [Hazard|Hazards] can be [Consume|Consumed] an additional time"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Base parameters must already include current allocation; only mapped deltas are applied.",
+    "Partial scenario evaluator: skill levels, damage, defense, attributes, support gems and conditional modifiers are not modeled.",
+    "Do not select a build solely by this comparison. Rearm stacking ignored unless explicitly enabled as an assumption."
+  ]
+}
