@@ -1,0 +1,1 @@
+Use versioned official data. Distinguish heuristic scores from verified DPS. Verify external adapters before claiming support. Preserve existing files. Test each milestone. No client automation or credentials.
