@@ -1,0 +1,3 @@
+import assert from 'node:assert/strict';
+import {simulate,compareScenarios} from './rotation.mjs';
+const a=simulate({}),b=simulate({});assert.deepEqual(a,b);assert.equal(a.metrics.rearms,0);assert.equal(simulate({freezePerHit:0}).metrics.consumes,0);assert.equal(simulate({mana:0,manaRegen:0}).metrics.damage,0);assert(a.metrics.impalesExtracted<=a.metrics.impalesApplied);assert(a.metrics.consumes<=a.metrics.freezes*a.parameters.freezeConsumes);assert.throws(()=>simulate({step:0}));assert.throws(()=>simulate({rearmChance:2}));assert.equal(compareScenarios({variants:[{name:'same',overrides:{}}]}).variants[0].deltaPct,0);console.log('Rotation model tests passed');
