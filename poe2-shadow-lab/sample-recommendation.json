@@ -1,0 +1,1034 @@
+{
+  "request": {
+    "snapshot": {
+      "class": "Shadow",
+      "allocatedNodeIds": []
+    },
+    "availablePoints": 10,
+    "profile": "balanced",
+    "features": {
+      "necrotic": false,
+      "poison": false
+    }
+  },
+  "result": {
+    "version": "1.0.0",
+    "evaluation": "heuristic_not_dps",
+    "initialNodeIds": [],
+    "availablePoints": 10,
+    "candidates": [
+      {
+        "profile": "balanced",
+        "allocatedNodeIds": [
+          "52980",
+          "18970",
+          "17366",
+          "29361",
+          "48198",
+          "15975",
+          "62984",
+          "21336",
+          "65437",
+          "63064"
+        ],
+        "addedNodeIds": [
+          "52980",
+          "18970",
+          "17366",
+          "29361",
+          "48198",
+          "15975",
+          "62984",
+          "21336",
+          "65437",
+          "63064"
+        ],
+        "effectiveSkillIds": [
+          23890,
+          44625,
+          10858,
+          16678,
+          3448,
+          36513,
+          45285,
+          27741,
+          50744,
+          3680
+        ],
+        "heuristicGain": 26.025,
+        "nodes": [
+          {
+            "id": "52980",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "+8 to [Evasion] Rating",
+              "+5 to maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 2,
+            "components": {
+              "damage": 0,
+              "defense": 2,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "18970",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "+8 to [Evasion] Rating",
+              "+5 to maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 2,
+            "components": {
+              "damage": 0,
+              "defense": 2,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "17366",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "12% increased [Evasion|Evasion Rating]",
+              "12% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 2.4,
+            "components": {
+              "damage": 0,
+              "defense": 2.4,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "29361",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "12% increased [Evasion|Evasion Rating]",
+              "12% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 2.4,
+            "components": {
+              "damage": 0,
+              "defense": 2.4,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "48198",
+            "name": "Shadewalk",
+            "stats": [
+              "4% increased Movement Speed",
+              "15% increased Mana Regeneration Rate",
+              "+5 to [Dexterity|Dexterity] and [Intelligence|Intelligence]"
+            ],
+            "score": 2.375,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 2.375
+            },
+            "skipped": []
+          },
+          {
+            "id": "15975",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "12% increased [Evasion|Evasion Rating]",
+              "12% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 2.4,
+            "components": {
+              "damage": 0,
+              "defense": 2.4,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "62984",
+            "name": "Mindful Awareness",
+            "stats": [
+              "24% increased [Evasion|Evasion Rating]",
+              "24% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 4.8,
+            "components": {
+              "damage": 0,
+              "defense": 4.8,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "21336",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "12% increased [Evasion|Evasion Rating]",
+              "12% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 2.4,
+            "components": {
+              "damage": 0,
+              "defense": 2.4,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "65437",
+            "name": "Evasion",
+            "stats": [
+              "15% increased [Evasion|Evasion Rating]"
+            ],
+            "score": 1.5,
+            "components": {
+              "damage": 0,
+              "defense": 1.5,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "63064",
+            "name": "From the Shadows",
+            "stats": [
+              "30% increased Damage with [Ambushing] Skills",
+              "30% increased [Evasion] Rating if [Stealth] has broken [Recently]",
+              "6% increased Movement Speed while in [Stealth]"
+            ],
+            "score": 3.75,
+            "components": {
+              "damage": 0,
+              "defense": 3,
+              "control": 0,
+              "cycle": 0.75
+            },
+            "skipped": []
+          }
+        ]
+      },
+      {
+        "profile": "boss",
+        "allocatedNodeIds": [
+          "52980",
+          "18970",
+          "17366",
+          "29361",
+          "48198",
+          "40068",
+          "32683",
+          "53149",
+          "15975",
+          "62984"
+        ],
+        "addedNodeIds": [
+          "52980",
+          "18970",
+          "17366",
+          "29361",
+          "48198",
+          "40068",
+          "32683",
+          "53149",
+          "15975",
+          "62984"
+        ],
+        "effectiveSkillIds": [
+          23890,
+          44625,
+          10858,
+          16678,
+          3448,
+          40781,
+          53204,
+          18789,
+          36513,
+          45285
+        ],
+        "heuristicGain": 22.650000000000002,
+        "nodes": [
+          {
+            "id": "52980",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "+8 to [Evasion] Rating",
+              "+5 to maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 1.6,
+            "components": {
+              "damage": 0,
+              "defense": 2,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "18970",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "+8 to [Evasion] Rating",
+              "+5 to maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 1.6,
+            "components": {
+              "damage": 0,
+              "defense": 2,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "17366",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "12% increased [Evasion|Evasion Rating]",
+              "12% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 1.92,
+            "components": {
+              "damage": 0,
+              "defense": 2.4,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "29361",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "12% increased [Evasion|Evasion Rating]",
+              "12% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 1.92,
+            "components": {
+              "damage": 0,
+              "defense": 2.4,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "48198",
+            "name": "Shadewalk",
+            "stats": [
+              "4% increased Movement Speed",
+              "15% increased Mana Regeneration Rate",
+              "+5 to [Dexterity|Dexterity] and [Intelligence|Intelligence]"
+            ],
+            "score": 2.85,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 2.375
+            },
+            "skipped": []
+          },
+          {
+            "id": "40068",
+            "name": "Immobilisation Buildup",
+            "stats": [
+              "15% increased [Immobilised|Immobilisation] Buildup"
+            ],
+            "score": 2.0999999999999996,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 1.5,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "32683",
+            "name": "Paralysed in Fear",
+            "stats": [
+              "20% increased [Blind] Duration",
+              "Enemies are [Intimidate|Intimidated] for 4 seconds when you [Immobilised|Immobilise] them",
+              "20% increased [Immobilised|Immobilisation] Buildup"
+            ],
+            "score": 2.8,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 2,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "53149",
+            "name": "Immobilisation Buildup",
+            "stats": [
+              "15% increased [Immobilised|Immobilisation] Buildup"
+            ],
+            "score": 2.0999999999999996,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 1.5,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "15975",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "12% increased [Evasion|Evasion Rating]",
+              "12% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 1.92,
+            "components": {
+              "damage": 0,
+              "defense": 2.4,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "62984",
+            "name": "Mindful Awareness",
+            "stats": [
+              "24% increased [Evasion|Evasion Rating]",
+              "24% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 3.84,
+            "components": {
+              "damage": 0,
+              "defense": 4.8,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          }
+        ]
+      },
+      {
+        "profile": "clear",
+        "allocatedNodeIds": [
+          "52980",
+          "18970",
+          "11938",
+          "17366",
+          "39964",
+          "48198",
+          "15975",
+          "62984",
+          "65437",
+          "63064"
+        ],
+        "addedNodeIds": [
+          "52980",
+          "18970",
+          "11938",
+          "17366",
+          "39964",
+          "48198",
+          "15975",
+          "62984",
+          "65437",
+          "63064"
+        ],
+        "effectiveSkillIds": [
+          23890,
+          44625,
+          65297,
+          10858,
+          64393,
+          3448,
+          36513,
+          45285,
+          50744,
+          3680
+        ],
+        "heuristicGain": 23.48,
+        "nodes": [
+          {
+            "id": "52980",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "+8 to [Evasion] Rating",
+              "+5 to maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 1.6,
+            "components": {
+              "damage": 0,
+              "defense": 2,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "18970",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "+8 to [Evasion] Rating",
+              "+5 to maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 1.6,
+            "components": {
+              "damage": 0,
+              "defense": 2,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "11938",
+            "name": "Mana Regeneration",
+            "stats": [
+              "10% increased Mana Regeneration Rate"
+            ],
+            "score": 2,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 1.25
+            },
+            "skipped": []
+          },
+          {
+            "id": "17366",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "12% increased [Evasion|Evasion Rating]",
+              "12% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 1.92,
+            "components": {
+              "damage": 0,
+              "defense": 2.4,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "39964",
+            "name": "Mana Regeneration",
+            "stats": [
+              "10% increased Mana Regeneration Rate"
+            ],
+            "score": 2,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 1.25
+            },
+            "skipped": []
+          },
+          {
+            "id": "48198",
+            "name": "Shadewalk",
+            "stats": [
+              "4% increased Movement Speed",
+              "15% increased Mana Regeneration Rate",
+              "+5 to [Dexterity|Dexterity] and [Intelligence|Intelligence]"
+            ],
+            "score": 3.8000000000000003,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 2.375
+            },
+            "skipped": []
+          },
+          {
+            "id": "15975",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "12% increased [Evasion|Evasion Rating]",
+              "12% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 1.92,
+            "components": {
+              "damage": 0,
+              "defense": 2.4,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "62984",
+            "name": "Mindful Awareness",
+            "stats": [
+              "24% increased [Evasion|Evasion Rating]",
+              "24% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 3.84,
+            "components": {
+              "damage": 0,
+              "defense": 4.8,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "65437",
+            "name": "Evasion",
+            "stats": [
+              "15% increased [Evasion|Evasion Rating]"
+            ],
+            "score": 1.2000000000000002,
+            "components": {
+              "damage": 0,
+              "defense": 1.5,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "63064",
+            "name": "From the Shadows",
+            "stats": [
+              "30% increased Damage with [Ambushing] Skills",
+              "30% increased [Evasion] Rating if [Stealth] has broken [Recently]",
+              "6% increased Movement Speed while in [Stealth]"
+            ],
+            "score": 3.6000000000000005,
+            "components": {
+              "damage": 0,
+              "defense": 3,
+              "control": 0,
+              "cycle": 0.75
+            },
+            "skipped": []
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Ordinary passive connectivity only; no ascendancy or weapon-set allocation",
+      "Profile scores are not comparable across weights",
+      "No PoB damage simulation",
+      "Feature flags are user supplied; not inferred from equipment"
+    ]
+  },
+  "incremental": {
+    "version": "1.0.0",
+    "evaluation": "heuristic_not_dps",
+    "initialNodeIds": [
+      "52980",
+      "18970",
+      "17366",
+      "29361",
+      "48198",
+      "15975",
+      "62984",
+      "21336",
+      "65437",
+      "63064"
+    ],
+    "availablePoints": 5,
+    "candidates": [
+      {
+        "profile": "boss",
+        "allocatedNodeIds": [
+          "52980",
+          "18970",
+          "17366",
+          "29361",
+          "48198",
+          "15975",
+          "62984",
+          "21336",
+          "65437",
+          "63064",
+          "40068",
+          "32683",
+          "49220",
+          "14725",
+          "34233"
+        ],
+        "addedNodeIds": [
+          "40068",
+          "32683",
+          "49220",
+          "14725",
+          "34233"
+        ],
+        "effectiveSkillIds": [
+          23890,
+          44625,
+          10858,
+          16678,
+          3448,
+          36513,
+          45285,
+          27741,
+          50744,
+          3680,
+          40781,
+          53204,
+          30276,
+          38083,
+          363
+        ],
+        "heuristicGain": 10.899999999999999,
+        "nodes": [
+          {
+            "id": "40068",
+            "name": "Immobilisation Buildup",
+            "stats": [
+              "15% increased [Immobilised|Immobilisation] Buildup"
+            ],
+            "score": 2.0999999999999996,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 1.5,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "32683",
+            "name": "Paralysed in Fear",
+            "stats": [
+              "20% increased [Blind] Duration",
+              "Enemies are [Intimidate|Intimidated] for 4 seconds when you [Immobilised|Immobilise] them",
+              "20% increased [Immobilised|Immobilisation] Buildup"
+            ],
+            "score": 2.8,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 2,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "49220",
+            "name": "Nimble Hands",
+            "stats": [
+              "8% increased [SkillSpeed|Skill Speed]",
+              "+5 to [Dexterity|Dexterity] and [Intelligence|Intelligence]"
+            ],
+            "score": 1.2,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 1
+            },
+            "skipped": []
+          },
+          {
+            "id": "14725",
+            "name": "Skill Speed",
+            "stats": [
+              "3% increased [SkillSpeed|Skill Speed]"
+            ],
+            "score": 0.44999999999999996,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 0.375
+            },
+            "skipped": []
+          },
+          {
+            "id": "34233",
+            "name": "Careful Planning",
+            "stats": [
+              "5% increased [SkillSpeed|Skill Speed]",
+              "15% increased [CooldownRecovery|Cooldown Recovery Rate]"
+            ],
+            "score": 4.35,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 3.625
+            },
+            "skipped": []
+          }
+        ]
+      },
+      {
+        "profile": "survival",
+        "allocatedNodeIds": [
+          "52980",
+          "18970",
+          "17366",
+          "29361",
+          "48198",
+          "15975",
+          "62984",
+          "21336",
+          "65437",
+          "63064",
+          "30634",
+          "24647",
+          "56045",
+          "62841",
+          "53941"
+        ],
+        "addedNodeIds": [
+          "30634",
+          "24647",
+          "56045",
+          "62841",
+          "53941"
+        ],
+        "effectiveSkillIds": [
+          23890,
+          44625,
+          10858,
+          16678,
+          3448,
+          36513,
+          45285,
+          27741,
+          50744,
+          3680,
+          2853,
+          24647,
+          56045,
+          62841,
+          53941
+        ],
+        "heuristicGain": 18,
+        "nodes": [
+          {
+            "id": "30634",
+            "name": "Evasion",
+            "stats": [
+              "15% increased [Evasion|Evasion Rating]"
+            ],
+            "score": 3.75,
+            "components": {
+              "damage": 0,
+              "defense": 1.5,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "24647",
+            "name": "Attribute",
+            "stats": [
+              "+5 to any [Attributes|Attribute]"
+            ],
+            "score": 0,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "56045",
+            "name": "Attribute",
+            "stats": [
+              "+5 to any [Attributes|Attribute]"
+            ],
+            "score": 0,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "62841",
+            "name": "Evasion and Energy Shield",
+            "stats": [
+              "12% increased [Evasion|Evasion Rating]",
+              "12% increased maximum [EnergyShield|Energy Shield]"
+            ],
+            "score": 6,
+            "components": {
+              "damage": 0,
+              "defense": 2.4,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          },
+          {
+            "id": "53941",
+            "name": "Shimmering",
+            "stats": [
+              "10% [FasterESRechargeStart|faster start of Energy Shield Recharge]",
+              "20% increased [Evasion] Rating if you haven't been [Hit] [Recently]",
+              "3% increased Movement Speed while you have [EnergyShield|Energy Shield]"
+            ],
+            "score": 8.25,
+            "components": {
+              "damage": 0,
+              "defense": 3.3,
+              "control": 0,
+              "cycle": 0
+            },
+            "skipped": []
+          }
+        ]
+      },
+      {
+        "profile": "clear",
+        "allocatedNodeIds": [
+          "52980",
+          "18970",
+          "17366",
+          "29361",
+          "48198",
+          "15975",
+          "62984",
+          "21336",
+          "65437",
+          "63064",
+          "11938",
+          "39964",
+          "49220",
+          "14725",
+          "34233"
+        ],
+        "addedNodeIds": [
+          "11938",
+          "39964",
+          "49220",
+          "14725",
+          "34233"
+        ],
+        "effectiveSkillIds": [
+          23890,
+          44625,
+          10858,
+          16678,
+          3448,
+          36513,
+          45285,
+          27741,
+          50744,
+          3680,
+          65297,
+          64393,
+          30276,
+          38083,
+          363
+        ],
+        "heuristicGain": 12,
+        "nodes": [
+          {
+            "id": "11938",
+            "name": "Mana Regeneration",
+            "stats": [
+              "10% increased Mana Regeneration Rate"
+            ],
+            "score": 2,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 1.25
+            },
+            "skipped": []
+          },
+          {
+            "id": "39964",
+            "name": "Mana Regeneration",
+            "stats": [
+              "10% increased Mana Regeneration Rate"
+            ],
+            "score": 2,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 1.25
+            },
+            "skipped": []
+          },
+          {
+            "id": "49220",
+            "name": "Nimble Hands",
+            "stats": [
+              "8% increased [SkillSpeed|Skill Speed]",
+              "+5 to [Dexterity|Dexterity] and [Intelligence|Intelligence]"
+            ],
+            "score": 1.6,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 1
+            },
+            "skipped": []
+          },
+          {
+            "id": "14725",
+            "name": "Skill Speed",
+            "stats": [
+              "3% increased [SkillSpeed|Skill Speed]"
+            ],
+            "score": 0.6000000000000001,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 0.375
+            },
+            "skipped": []
+          },
+          {
+            "id": "34233",
+            "name": "Careful Planning",
+            "stats": [
+              "5% increased [SkillSpeed|Skill Speed]",
+              "15% increased [CooldownRecovery|Cooldown Recovery Rate]"
+            ],
+            "score": 5.800000000000001,
+            "components": {
+              "damage": 0,
+              "defense": 0,
+              "control": 0,
+              "cycle": 3.625
+            },
+            "skipped": []
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Ordinary passive connectivity only; no ascendancy or weapon-set allocation",
+      "Profile scores are not comparable across weights",
+      "No PoB damage simulation",
+      "Feature flags are user supplied; not inferred from equipment"
+    ]
+  }
+}
