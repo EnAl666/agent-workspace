@@ -1,0 +1,149 @@
+{
+  "version": "1.0.0",
+  "status": "provisional_guide_not_live_verified",
+  "level": 31,
+  "stage": {
+    "min": 31,
+    "max": 40,
+    "chapter": "Act 3",
+    "required": [
+      "Freezing Trap",
+      "Shroud",
+      "Concussive Trap",
+      "Detonate"
+    ],
+    "optional": [
+      "Electrocution Trap"
+    ],
+    "rotation": [
+      "Build Darkness if supported",
+      "Prepare Freeze",
+      "Place armed Concussive Traps",
+      "Detonate while in Stealth if feasible"
+    ],
+    "gear": "Check mana and cooldown availability before stacking damage.",
+    "targets": [
+      "55114",
+      "63659",
+      "30408"
+    ],
+    "next": "Evaluate Null Trap at level 41"
+  },
+  "missingSkills": [
+    "Detonate"
+  ],
+  "targetRoutes": [
+    {
+      "id": "55114",
+      "name": "Specialty Sapper",
+      "cost": 15,
+      "route": [
+        "10364",
+        "55342",
+        "17248",
+        "53960",
+        "8975",
+        "61196",
+        "56045",
+        "11604",
+        "17088",
+        "16387",
+        "24958",
+        "49652",
+        "39167",
+        "28637",
+        "55114"
+      ]
+    },
+    {
+      "id": "63659",
+      "name": "Clever Construction",
+      "cost": 21,
+      "route": [
+        "10364",
+        "55342",
+        "17248",
+        "53960",
+        "8975",
+        "61196",
+        "56045",
+        "11604",
+        "17088",
+        "16387",
+        "51741",
+        "57821",
+        "31765",
+        "59538",
+        "34912",
+        "4664",
+        "43938",
+        "37688",
+        "34449",
+        "27834",
+        "63659"
+      ]
+    },
+    {
+      "id": "30408",
+      "name": "Efficient Contraptions",
+      "cost": 22,
+      "route": [
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "34136",
+        "29479",
+        "24825",
+        "16460",
+        "6772",
+        "60505",
+        "28050",
+        "63888",
+        "35901",
+        "27500",
+        "11825",
+        "54984",
+        "34015",
+        "48116",
+        "18624",
+        "39608",
+        "43238",
+        "30408"
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "kind": "missing_skill",
+      "items": [
+        "Detonate"
+      ],
+      "detail": "Check gem availability and level/attribute requirements; not a mandatory purchase."
+    },
+    {
+      "kind": "resistance_gap",
+      "element": "fire",
+      "current": 40,
+      "target": 75,
+      "detail": "Planning target; not a campaign requirement."
+    },
+    {
+      "kind": "resistance_gap",
+      "element": "lightning",
+      "current": 55,
+      "target": 75,
+      "detail": "Planning target; not a campaign requirement."
+    },
+    {
+      "kind": "diagnosis",
+      "detail": "Check cooldown uses, recovery and arming before adding more skills."
+    }
+  ],
+  "limitations": [
+    "Chapter is a level estimate, not detected from Client.txt.",
+    "Skill unlocks and rotation are prior research hypotheses, not a complete validated gem database.",
+    "Missing skill detection uses English names only.",
+    "No DPS or mandatory ascendancy claim."
+  ]
+}
